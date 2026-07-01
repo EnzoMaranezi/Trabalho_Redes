@@ -4,6 +4,12 @@ out/
 !**/src/test/**/out/
 .kotlin
 
+# IntelliJ project files
+.idea/
+*.iml
+*.iws
+*.ipr
+
 ### Eclipse ###
 .apt_generated
 .classpath
